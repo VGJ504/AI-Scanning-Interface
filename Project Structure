@@ -1,0 +1,12 @@
+vibe-scanning/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── scan.py
+│
+├── templates/
+│   └── index.html
+│
+└── static/
+    └── style.css
