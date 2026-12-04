@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Scanning Interface</title>
+</head>
+<body>
+    <h1>AI-Assisted Scanner</h1>
+
+    <p>Target: scanme.nmap.org</p>
+
+    <button onclick="runScan()">Run Scan</button>
+
+    <pre id="results"></pre>
+
+    <script>
+        async function runScan() {
+            const response = await fetch('/scan');
+            const data = await response.json();
+
+            document.getElementById('results').textContent =
+                data.output;
+        }
+    </script>
+</body>
+</html>
