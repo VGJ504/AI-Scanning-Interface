@@ -1,0 +1,17 @@
+import requests
+
+def summarize_scan(scan_results):
+
+    payload = {
+        "model": "llama3",
+        "prompt":
+        f"Explain these scan results:\n\n{scan_results}",
+        "stream": False
+    }
+
+    response = requests.post(
+        "http://localhost:11434/api/generate",
+        json=payload
+    )
+
+    return response.json()["response"]
