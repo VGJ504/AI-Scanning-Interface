@@ -1,0 +1,19 @@
+AI Scanning Interface
+Educational project for the Vibe Coding assignment.
+Features
+Uses a preconfigured lab target
+Runs a light TCP scan
+Lists open ports and services
+Uses a local AI model to summarize findings
+Requirements
+Python 3.11+
+Flask
+Nmap
+Ollama (optional)
+Run
+pip install -r requirements.txt
+python app.py
+Open:
+ http://127.0.0.1:5000 
+Notice
+This application is intended for approved lab targets only.
